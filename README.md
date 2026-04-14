@@ -26,3 +26,9 @@ npm run dev
 Voice chat and GitHub integration are starter implementations:
 - voice chat uses browser WebRTC signaling and depends on microphone permissions plus peer-to-peer connectivity
 - GitHub attachment stores repo metadata and generated file maps; automatic push still needs a secure OAuth or token flow
+
+## Deployment Notes
+
+- Frontend live URL: `https://liveeditor34.vercel.app`
+- Backend `CLIENT_URL` should be set to `https://liveeditor34.vercel.app`
+- If you deploy the backend on Render, set the service root directory to `server`, use `npm install` as the build command, and `npm start` as the start command
