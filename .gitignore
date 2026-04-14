@@ -1,0 +1,21 @@
+# Environment files
+server/.env
+client/.env
+*.local
+
+# Node modules (root + all subfolders)
+node_modules/
+**/node_modules/
+C:\Users\admin\Desktop\neoncode-live-starter\Live-Editor\client\src\pages\RoomPage.jsx
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build folders
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
